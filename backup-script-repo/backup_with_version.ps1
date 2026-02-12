@@ -1,4 +1,4 @@
-param([string]$file = "data_engine.py")
+param([string]$file = "sample.py")
 
 if (-not (Test-Path $file)) {
     Write-Host "File not found: $file" -ForegroundColor Red
