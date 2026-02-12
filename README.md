@@ -12,7 +12,7 @@ A simple PowerShell script that creates timestamped backups of files with automa
 ## Usage
 
 ```powershell
-# Backup with default file (data_engine.py)
+# Backup with default file (sample.py)
 .\backup_with_version.ps1
 
 # Backup specific file
@@ -24,9 +24,9 @@ A simple PowerShell script that creates timestamped backups of files with automa
 
 ## Output Format
 ```
-data_engine_20250212_143052_01.py
-data_engine_20250212_143055_02.py
-data_engine_20250212_143100_03.py
+sample_20250212_143052_01.py
+sample_20250212_143055_02.py
+sample_20250212_143100_03.py
 ```
 
 ## How It Works
